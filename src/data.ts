@@ -11,6 +11,9 @@ export const profile = {
   resume: '/NumairMajid.pdf',
   summary:
     'Full-stack engineer with hands-on experience designing and deploying AI-powered applications and scalable web platforms. Skilled in NLP, computer vision, and predictive analytics, with deep expertise in Ruby on Rails, Python, React, and AWS CDK infrastructure-as-code.',
+  focusTitle: 'AI-enabled full stack',
+  focusBody:
+    'Shipping production systems that connect ML models, APIs, and product UI — from RAG and computer vision to Rails/Python backends and cloud infrastructure.',
 }
 
 export const experience = [
@@ -40,11 +43,13 @@ export const experience = [
   {
     company: 'VinAudit.com Inc.',
     role: 'Software Engineer',
-    period: 'Previous',
+    period: 'Aug 2025 — Apr 2026',
     location: 'Remote',
     highlights: [
-      'Contributed to vehicle history and data platforms serving consumers and business customers at scale.',
-      'Worked across backend services and product features for high-volume VIN and vehicle-data workflows.',
+      'Built and improved features on VinAudit’s vehicle history platform, helping consumers and businesses run reliable VIN checks at scale.',
+      'Worked across backend services and data workflows for high-volume vehicle-history lookups, title records, and related product surfaces.',
+      'Contributed to search and reporting flows used in production VIN and vehicle-data experiences.',
+      'Collaborated with product and engineering to ship stable APIs and UI integrations for vehicle-data customers.',
     ],
   },
   {
@@ -63,46 +68,46 @@ export const experience = [
 
 export const projects = [
   {
+    name: 'Medical Image Processing Using CNN and BERT',
+    description:
+      'Dissertation system for automated cancer detection that combines Convolutional Neural Networks with Clinical-BERT. Uses multi-modal learning — clinical report text plus imaging — to improve diagnostic accuracy and model interpretability for real-world healthcare use.',
+    stack: ['Python', 'TensorFlow', 'PyTorch', 'Clinical-BERT', 'CNN', 'NLP'],
+    href: 'https://github.com/NumairMajid123/Plant_disease_detection',
+  },
+  {
     name: 'RAG Chatbot Platform',
     description:
-      'Retrieval-augmented generation pipeline with vector databases and LLMs for domain-specific, context-aware answers.',
+      'Retrieval-augmented generation pipeline that pairs vector databases (FAISS/Pinecone) with LLMs for domain-specific, context-aware answers. Trained on proprietary datasets with Pico Analysis for conversation insights; cut hallucinations by ~40% and automated CSV-to-chatbot JSON transforms with NLP.',
     stack: ['Python', 'LLMs', 'FAISS', 'Pinecone', 'NLP'],
     href: 'https://github.com/NumairMajid123/RAG_chatbot',
   },
   {
-    name: 'VisAutoML',
+    name: 'Music Generation Using LSTM',
     description:
-      'Full-stack AutoML experience with separate frontend and backend for visual model building and experimentation.',
-    stack: ['JavaScript', 'Python', 'ML'],
-    href: 'https://github.com/NumairMajid123/VisAutoML_Frontend',
+      'Sequence-based neural network that generates original classical-style compositions. Trained on classical datasets to learn melody and harmony patterns, with a Flask interface where users seed an initial melody to guide generation.',
+    stack: ['Python', 'TensorFlow', 'LSTM', 'Music21', 'Flask'],
+    href: 'https://github.com/NumairMajid123/text-generation',
   },
   {
-    name: 'Medical Image Processing (CNN + BERT)',
+    name: 'Image Recognition for Product Categorization',
     description:
-      'Dissertation project combining CNNs with Clinical-BERT for multi-modal cancer detection from images and clinical reports.',
-    stack: ['Python', 'TensorFlow', 'PyTorch', 'NLP'],
-    href: 'https://github.com/NumairMajid123/Plant_disease_detection',
+      'AI image recognition for ecommerce that classifies products from photos, trained on a large product-image dataset with counterfeit-detection features. Reduced manual sorting and improved catalog searchability.',
+    stack: ['Python', 'TensorFlow', 'CNN', 'OpenCV'],
+    href: 'https://github.com/NumairMajid123/Python-open-CV',
   },
   {
     name: 'Maple HR',
     description:
-      'Modern HR platform for onboarding, attendance, and performance — full-stack features on a scalable secure architecture.',
+      'Modern HR management platform covering employee onboarding, attendance tracking, and performance reviews. Delivered full-stack features with cross-functional teams on a scalable, secure Ruby on Rails + Vue.js architecture hosted on AWS.',
     stack: ['Ruby on Rails', 'Vue.js', 'AWS', 'SQL Server'],
     href: 'https://github.com/NumairMajid123',
   },
   {
-    name: 'Music Generation with LSTM',
+    name: 'VisAutoML',
     description:
-      'Sequence model that learns classical melody patterns and generates new compositions through a Flask interface.',
-    stack: ['Python', 'TensorFlow', 'LSTM', 'Flask'],
-    href: 'https://github.com/NumairMajid123/text-generation',
-  },
-  {
-    name: 'Ecommerce Admin API',
-    description:
-      'Admin-facing API layer for ecommerce operations, built for clean REST integration and operational tooling.',
-    stack: ['Python', 'FastAPI'],
-    href: 'https://github.com/NumairMajid123/ecommerce_admin_api',
+      'Full-stack AutoML product with separate frontend and backend for visual model building and experimentation — connecting data prep, training workflows, and an interactive UI for ML exploration.',
+    stack: ['JavaScript', 'Python', 'ML'],
+    href: 'https://github.com/NumairMajid123/VisAutoML_Frontend',
   },
 ]
 
@@ -146,7 +151,7 @@ export const skills = {
 }
 
 export const education = {
-  school: 'University of the Central Punjab',
+  school: 'University of the Punjab',
   degree: "Bachelor's Degree — Information and Technology",
   period: '2015 — 2019',
 }

@@ -1,6 +1,6 @@
 # Hi, I'm Numair Majid 👋
 
-**Senior Full Stack Engineer** based in Lahore, Pakistan — building AI-powered applications and scalable platforms with **Ruby on Rails**, **Python**, **React**, and **AWS**.
+**Senior Full Stack Engineer** based in Lahore, Pakistan — **AI-enabled full stack** building AI-powered applications and scalable platforms with **Ruby on Rails**, **Python**, **React**, and **AWS**. University of the Punjab (IT, 2015–2019).
 
 ### What I work on
 - Full-stack product engineering (Rails · Django/FastAPI · React/Next.js)
@@ -10,7 +10,7 @@
 ### Experience
 - **Andela** — Senior Software Engineer
 - **Code Expedition** — Full-Stack Engineer
-- **VinAudit.com** — Software Engineer
+- **VinAudit.com** — Software Engineer (Aug 2025 — Apr 2026)
 - **Devsinc** — Software Engineer
 
 ### Links

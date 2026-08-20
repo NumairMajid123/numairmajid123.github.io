@@ -146,11 +146,8 @@ export default function App() {
               </div>
               <div>
                 <span className="meta-label">Focus</span>
-                <strong>AI-enabled full stack</strong>
-                <p>
-                  Production systems spanning backend services, frontend UX, and
-                  cloud infrastructure.
-                </p>
+                <strong>{profile.focusTitle}</strong>
+                <p>{profile.focusBody}</p>
               </div>
             </div>
           </div>
